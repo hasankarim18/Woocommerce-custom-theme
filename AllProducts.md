@@ -1,7 +1,3 @@
-Here’s a **clean, well-structured Markdown guide** you can copy and save. I’ve formatted it like documentation with highlighted code, definitions, and important notes.
-
----
-
 # 🛒 Custom WooCommerce Theme Development Guide
 
 ## 📌 Goal
